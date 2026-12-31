@@ -1,0 +1,89 @@
+fp_rank,lnp_fp_pct,on_fp_pct,alp_fp_pct,grn_fp_pct,oth_fp_pct,lnp_district,on_district,alp_district,grn_district,oth_district
+1,59.87,44.19,34.39,44.22,36.86,Malvern,Murray Plains,Dandenong,Brunswick,Benambra
+2,57.09,40.42,29.77,38.16,27.71,Brighton,Morwell,St Albans,Richmond,Hawthorn
+3,55.15,39.29,29.26,38.09,25.79,Warrandyte,Narracan,Clarinda,Melbourne,Ovens Valley
+4,54.69,38.94,28.03,36.94,25.77,Sandringham,Mildura,Mulgrave,Northcote,Footscray
+5,54.42,36.87,27.5,30.54,25.68,Kew,Gippsland East,Laverton,Prahran,Kew
+6,53.6,35.12,27.31,29.5,24.06,Bulleen,Gippsland South,Narre Warren South,Pascoe Vale,Williamstown
+7,52.43,33.78,26.54,24.42,23.32,Caulfield,Euroa,Lara,Footscray,Preston
+8,51.82,33.6,26.18,23.02,22.7,Mornington,Lowan,Kororoit,Albert Park,Essendon
+9,48.89,32.81,26.15,21.25,21.8,Glen Waverley,Ripon,Thomastown,Geelong,Brunswick
+10,48.79,32.28,25.45,20.64,19.95,Rowville,Pakenham,Point Cook,Preston,Broadmeadows
+11,48.19,31.28,25.31,20.59,17.97,Hawthorn,Bass,Broadmeadows,Oakleigh,Werribee
+12,47.35,31.02,25.26,19.47,17.81,Berwick,Lara,Oakleigh,Ivanhoe,Northcote
+13,46.99,30.91,25.16,19.3,17.67,Ashwood,Shepparton,Narre Warren North,Caulfield,Greenvale
+14,46.14,30.84,24.15,19.15,16.65,Bentleigh,Eildon,Wendouree,Monbulk,Melbourne
+15,45.55,30.65,23.98,19.08,16.23,Nepean,Melton,Cranbourne,Laverton,Pascoe Vale
+16,43.65,30.62,23.57,18.94,15.17,Shepparton,Sunbury,Bundoora,Polwarth,Shepparton
+17,43.56,30.37,23.41,18.67,15.0,South-West Coast,Eureka,Greenvale,South Barwon,Sydenham
+18,43.42,29.78,23.39,17.97,14.64,Euroa,Hastings,Bentleigh,Ashwood,Richmond
+19,43.32,29.3,23.21,17.95,14.38,Box Hill,Ovens Valley,Mill Park,Brighton,Kororoit
+20,43.06,29.09,23.05,17.61,14.26,Mildura,Yan Yean,Northcote,Broadmeadows,Macedon
+21,42.9,27.88,22.73,17.4,14.25,Mordialloc,South-West Coast,Glen Waverley,Bendigo West,Tarneit
+22,42.61,27.11,22.72,17.2,14.17,Lowan,Mill Park,Preston,Bellarine,St Albans
+23,42.21,27.05,22.52,17.19,13.97,Polwarth,Benambra,Pascoe Vale,Box Hill,Thomastown
+24,41.9,26.09,22.23,17.19,13.8,Evelyn,Sydenham,Bellarine,Williamstown,Frankston
+25,40.86,25.4,22.21,17.08,13.55,Ringwood,Evelyn,Niddrie,Eltham,Ringwood
+26,40.04,24.75,22.0,17.02,13.15,Croydon,Carrum,Werribee,Essendon,Ivanhoe
+27,39.96,24.65,21.86,17.0,12.47,Prahran,Cranbourne,Tarneit,Sandringham,Laverton
+28,39.15,24.53,21.63,16.46,12.39,Eltham,Kalkallo,Footscray,Ringwood,Sunbury
+29,38.86,23.86,21.26,16.16,12.2,Gippsland East,Bendigo West,Kalkallo,Wendouree,Mulgrave
+30,38.77,23.8,21.24,15.91,12.01,Niddrie,Narre Warren North,Carrum,Bundoora,Eildon
+31,38.42,23.49,21.13,15.66,11.99,Gippsland South,Werribee,Mordialloc,Tarneit,Clarinda
+32,38.4,23.32,21.1,15.39,11.73,Murray Plains,Wendouree,Ivanhoe,Frankston,Melton
+33,38.35,23.28,21.09,15.25,11.61,Bendigo East,Greenvale,Williamstown,Croydon,Bendigo West
+34,37.93,22.2,21.08,14.81,11.59,Bayswater,Narre Warren South,Eltham,Bayswater,Albert Park
+35,37.67,22.15,21.0,14.77,11.47,Albert Park,Bendigo East,Box Hill,Macedon,Nepean
+36,36.37,22.06,20.58,14.73,11.13,Bellarine,Macedon,Sydenham,Malvern,Kalkallo
+37,35.8,21.98,20.07,14.72,11.13,Ivanhoe,Monbulk,Monbulk,Eureka,Point Cook
+38,35.42,21.38,19.61,14.65,11.08,Oakleigh,Niddrie,Melton,Dandenong,Mornington
+39,35.4,21.29,19.56,14.49,10.64,Narracan,Kororoit,Bendigo West,Mordialloc,Eureka
+40,35.21,21.2,19.11,14.28,10.55,Yan Yean,Thomastown,Frankston,Narre Warren South,South Barwon
+41,35.09,21.13,19.09,13.97,10.52,Bass,Point Cook,Geelong,Nepean,Croydon
+42,34.63,21.1,18.88,13.79,10.47,Ovens Valley,Frankston,Yan Yean,Warrandyte,Bendigo East
+43,34.57,20.56,18.48,13.48,10.13,Eildon,Polwarth,Bayswater,Bentleigh,Bundoora
+44,34.39,20.25,18.31,13.47,10.06,Hastings,Bayswater,Richmond,Narre Warren North,Narre Warren South
+45,34.01,20.21,18.26,13.45,10.05,South Barwon,Geelong,Essendon,Bass,Box Hill
+46,33.89,19.71,18.04,13.07,9.73,Mulgrave,Nepean,Ringwood,Berwick,Prahran
+47,33.44,19.66,17.73,13.02,9.69,Carrum,Tarneit,Hastings,Eildon,Cranbourne
+48,33.09,19.55,17.6,12.75,9.54,Macedon,South Barwon,Albert Park,Evelyn,Malvern
+49,32.9,19.29,17.39,12.74,9.35,Clarinda,Berwick,Ripon,Glen Waverley,Monbulk
+50,32.74,18.98,17.25,12.73,9.16,Geelong,Bellarine,Ashwood,Lara,Lara
+51,32.51,18.53,17.23,12.53,8.94,Pakenham,Croydon,South Barwon,Pakenham,Mill Park
+52,32.47,18.14,17.05,12.38,8.88,Kalkallo,St Albans,Sunbury,Cranbourne,Ashwood
+53,32.34,18.07,16.85,12.26,8.81,Bundoora,Rowville,Bendigo East,Bulleen,Pakenham
+54,31.27,18.06,16.76,12.22,8.53,Point Cook,Bundoora,Eureka,Carrum,Bayswater
+55,30.6,17.9,16.39,12.19,8.4,Frankston,Broadmeadows,Melbourne,Bendigo East,Dandenong
+56,30.23,17.06,15.94,12.16,8.36,Sunbury,Dandenong,Brunswick,Rowville,Wendouree
+57,29.94,16.2,15.82,11.96,8.34,Essendon,Eltham,Macedon,St Albans,Carrum
+58,29.56,15.98,15.66,11.74,8.23,Mill Park,Mornington,Croydon,Hastings,Niddrie
+59,29.45,15.89,15.13,11.73,8.12,Monbulk,Williamstown,Rowville,Clarinda,Narre Warren North
+60,29.45,14.81,14.94,11.65,7.74,Narre Warren North,Laverton,Berwick,South-West Coast,Ripon
+61,29.37,14.7,14.69,11.3,7.55,Morwell,Mulgrave,Bulleen,Melton,Mordialloc
+62,29.29,14.12,14.64,11.18,7.4,Cranbourne,Clarinda,Bass,Mill Park,Evelyn
+63,28.73,13.93,14.29,11.17,7.24,Sydenham,Mordialloc,Morwell,Mulgrave,Lowan
+64,28.57,13.27,14.28,11.06,6.96,Tarneit,Bentleigh,Sandringham,Hawthorn,Gippsland East
+65,28.01,13.18,13.89,11.02,6.89,Wendouree,Preston,Warrandyte,Point Cook,Yan Yean
+66,27.9,13.09,13.87,10.82,6.85,Thomastown,Warrandyte,Pakenham,Greenvale,Bulleen
+67,27.71,12.87,13.86,10.78,6.71,Benambra,Oakleigh,Caulfield,Thomastown,Geelong
+68,27.57,12.6,13.41,10.72,6.61,Bendigo West,Bulleen,Polwarth,Kororoit,Morwell
+69,27.52,12.6,12.61,10.71,6.5,Eureka,Pascoe Vale,Prahran,Mornington,Eltham
+70,27.44,12.08,12.54,10.61,6.36,Kororoit,Essendon,Evelyn,Kalkallo,Hastings
+71,26.71,11.09,12.18,10.61,6.12,Melton,Ringwood,Brighton,Werribee,Caulfield
+72,26.15,10.48,11.91,10.54,5.87,Narre Warren South,Ivanhoe,South-West Coast,Gippsland South,Oakleigh
+73,26.13,10.37,10.85,10.13,5.84,Laverton,Sandringham,Gippsland South,Narracan,Rowville
+74,25.94,10.12,10.41,9.93,5.74,St Albans,Albert Park,Mornington,Yan Yean,Euroa
+75,25.93,10.06,9.65,9.8,5.58,Werribee,Glen Waverley,Narracan,Ripon,Glen Waverley
+76,25.51,9.06,9.64,9.71,5.54,Dandenong,Footscray,Euroa,Sunbury,Bass
+77,24.83,8.91,9.55,9.59,5.53,Greenvale,Ashwood,Eildon,Sydenham,Narracan
+78,22.84,8.44,9.32,9.41,5.34,Richmond,Box Hill,Malvern,Niddrie,Berwick
+79,22.02,8.34,9.29,9.4,5.34,Melbourne,Brighton,Nepean,Gippsland East,Murray Plains
+80,21.78,8.28,8.23,9.32,5.21,Williamstown,Caulfield,Lowan,Morwell,Bellarine
+81,20.55,7.16,7.91,8.33,5.08,Lara,Prahran,Gippsland East,Lowan,Gippsland South
+82,20.15,6.85,7.51,7.97,5.0,Preston,Melbourne,Hawthorn,Kew,South-West Coast
+83,19.23,6.53,6.43,7.5,4.88,Broadmeadows,Malvern,Kew,Mildura,Polwarth
+84,19.16,6.32,6.31,7.42,4.45,Pascoe Vale,Northcote,Murray Plains,Euroa,Brighton
+85,19.14,6.05,6.18,5.76,4.32,Footscray,Richmond,Mildura,Murray Plains,Mildura
+86,15.89,5.54,5.9,4.84,4.08,Northcote,Hawthorn,Shepparton,Ovens Valley,Warrandyte
+87,13.09,5.5,5.45,4.4,3.72,Brunswick,Kew,Ovens Valley,Benambra,Bentleigh
+88,8.22,4.94,3.98,4.37,3.66,Ripon,Brunswick,Benambra,Shepparton,Sandringham
